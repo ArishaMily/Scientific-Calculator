@@ -1,0 +1,11 @@
+# Scientific Calculator
+
+A modern scientific calculator built with HTML, CSS and JavaScript.
+
+**Live demo:** https://arishamily.github.io/Scientific-Calculator/
+
+## Features
+- Basic operations: +, −, ×, ÷
+- sin, cos, tan (in degrees), log, ln
+- Square root, powers, factorial, percentage
+- π, e and brackets
